@@ -3,32 +3,22 @@
  * @param {string} t
  * @return {boolean}
  */
-var isAnagram = function(s, t) {
-    if (s.length != t.length){
-        return false
+var isAnagram = function (s, t) {
+    let hashmap = {}
+    if (s.length !== t.length) return false
+
+    for (let i = 0; i < s.length; i++) {
+        hashmap[s[i]] = (hashmap[s[i]] || 0) + 1
     }
 
-    const hashmap = new Map();
+    for (let i = 0; i < t.length; i++) {
+        if (!hashmap[t[i]]) return false
 
-    for (let i = 0;i < s.length; i++){
-        if (hashmap.has(s[i])) {
-            hashmap.set(s[i], hashmap.get(s[i]) + 1);
-        } else {
-            hashmap.set(s[i], 1)
+        hashmap[t[i]] = hashmap[t[i]] - 1
+        if (hashmap[t[i]] === 0) {
+            delete hashmap[t[i]]
         }
     }
 
-    for (let i = 0; i < t.length; i++){
-        if (!hashmap.has(t[i])) {
-            return false;
-        }
-
-        hashmap.set(t[i], hashmap.get(t[i]) - 1)
-
-        if (hashmap.get(t[i]) === 0) {
-            hashmap.delete(t[i]);
-        }
-    }
-
-    return hashmap.size == 0
+    return Object.keys(hashmap).length === 0
 };
