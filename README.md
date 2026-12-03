@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/lohit-dev/Leethub/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/lohit-dev/Leethub/tree/master/0064-minimum-path-sum) |
 | [0075-sort-colors](https://github.com/lohit-dev/Leethub/tree/master/0075-sort-colors) |
+| [0079-word-search](https://github.com/lohit-dev/Leethub/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/lohit-dev/Leethub/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/lohit-dev/Leethub/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0139-word-break](https://github.com/lohit-dev/Leethub/tree/master/0139-word-break) |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/lohit-dev/Leethub/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/lohit-dev/Leethub/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/lohit-dev/Leethub/tree/master/0049-group-anagrams) |
+| [0079-word-search](https://github.com/lohit-dev/Leethub/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/lohit-dev/Leethub/tree/master/0125-valid-palindrome) |
 | [0139-word-break](https://github.com/lohit-dev/Leethub/tree/master/0139-word-break) |
 | [0205-isomorphic-strings](https://github.com/lohit-dev/Leethub/tree/master/0205-isomorphic-strings) |
@@ -373,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/lohit-dev/Leethub/tree/master/0079-word-search) |
 | [0098-validate-binary-search-tree](https://github.com/lohit-dev/Leethub/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/lohit-dev/Leethub/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/lohit-dev/Leethub/tree/master/0101-symmetric-tree) |
@@ -456,6 +459,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0063-unique-paths-ii](https://github.com/lohit-dev/Leethub/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/lohit-dev/Leethub/tree/master/0064-minimum-path-sum) |
+| [0079-word-search](https://github.com/lohit-dev/Leethub/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/lohit-dev/Leethub/tree/master/0200-number-of-islands) |
 | [0934-shortest-bridge](https://github.com/lohit-dev/Leethub/tree/master/0934-shortest-bridge) |
 ## Knapsack Problem
@@ -513,4 +517,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/lohit-dev/Leethub/tree/master/1201-ugly-number-iii) |
+## Backtracking
+|  |
+| ------- |
+| [0079-word-search](https://github.com/lohit-dev/Leethub/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
