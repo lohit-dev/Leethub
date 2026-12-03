@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/lohit-dev/Leethub/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/lohit-dev/Leethub/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/lohit-dev/Leethub/tree/master/0238-product-of-array-except-self) |
+| [0268-missing-number](https://github.com/lohit-dev/Leethub/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/lohit-dev/Leethub/tree/master/0283-move-zeroes) |
 | [0300-longest-increasing-subsequence](https://github.com/lohit-dev/Leethub/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/lohit-dev/Leethub/tree/master/0322-coin-change) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/lohit-dev/Leethub/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/lohit-dev/Leethub/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/lohit-dev/Leethub/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/lohit-dev/Leethub/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/lohit-dev/Leethub/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/lohit-dev/Leethub/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/lohit-dev/Leethub/tree/master/0387-first-unique-character-in-a-string) |
@@ -208,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/lohit-dev/Leethub/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/lohit-dev/Leethub/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/lohit-dev/Leethub/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/lohit-dev/Leethub/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/lohit-dev/Leethub/tree/master/0414-third-maximum-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/lohit-dev/Leethub/tree/master/0628-maximum-product-of-three-numbers) |
 | [0977-squares-of-a-sorted-array](https://github.com/lohit-dev/Leethub/tree/master/0977-squares-of-a-sorted-array) |
@@ -238,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/lohit-dev/Leethub/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/lohit-dev/Leethub/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/lohit-dev/Leethub/tree/master/0209-minimum-size-subarray-sum) |
+| [0268-missing-number](https://github.com/lohit-dev/Leethub/tree/master/0268-missing-number) |
 | [0300-longest-increasing-subsequence](https://github.com/lohit-dev/Leethub/tree/master/0300-longest-increasing-subsequence) |
 | [0792-binary-search](https://github.com/lohit-dev/Leethub/tree/master/0792-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/lohit-dev/Leethub/tree/master/1004-max-consecutive-ones-iii) |
@@ -291,6 +295,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/lohit-dev/Leethub/tree/master/0013-roman-to-integer) |
 | [0062-unique-paths](https://github.com/lohit-dev/Leethub/tree/master/0062-unique-paths) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/lohit-dev/Leethub/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0268-missing-number](https://github.com/lohit-dev/Leethub/tree/master/0268-missing-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/lohit-dev/Leethub/tree/master/0628-maximum-product-of-three-numbers) |
 | [1201-ugly-number-iii](https://github.com/lohit-dev/Leethub/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/lohit-dev/Leethub/tree/master/1352-product-of-the-last-k-numbers) |
@@ -341,6 +346,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/lohit-dev/Leethub/tree/master/0268-missing-number) |
 | [2351-first-letter-to-appear-twice](https://github.com/lohit-dev/Leethub/tree/master/2351-first-letter-to-appear-twice) |
 ## Design
 |  |
